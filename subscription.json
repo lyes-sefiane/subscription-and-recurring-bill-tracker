@@ -1,0 +1,802 @@
+[
+    {
+        "name": "Spotify",
+        "cost": 13.99,
+        "cycle": "monthly",
+        "renewal_date": "2026-12-05",
+        "category": "Entertainment",
+        "is_active": false
+    },
+    {
+        "name": "Amazon Prime",
+        "cost": 9.99,
+        "cycle": "monthly",
+        "renewal_date": "2026-12-18",
+        "category": "Shopping",
+        "is_active": true
+    },
+    {
+        "name": "Amazon Prime Annual",
+        "cost": 99.0,
+        "cycle": "annually",
+        "renewal_date": "2027-04-10",
+        "category": "Shopping",
+        "is_active": true
+    },
+    {
+        "name": "Disney+",
+        "cost": 14.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-15",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "YouTube Premium",
+        "cost": 13.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-17",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Apple iCloud+ 200GB",
+        "cost": 3.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-04",
+        "category": "Cloud Storage",
+        "is_active": false
+    },
+    {
+        "name": "Google One 2TB",
+        "cost": 13.99,
+        "cycle": "monthly",
+        "renewal_date": "2026-12-22",
+        "category": "Cloud Storage",
+        "is_active": true
+    },
+    {
+        "name": "Microsoft 365 Personal",
+        "cost": 79.0,
+        "cycle": "annually",
+        "renewal_date": "2027-01-22",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Adobe Creative Cloud",
+        "cost": 74.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-04-04",
+        "category": "Software",
+        "is_active": true
+    },
+    {
+        "name": "ChatGPT Plus",
+        "cost": 20.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-19",
+        "category": "Software",
+        "is_active": true
+    },
+    {
+        "name": "GitHub Copilot",
+        "cost": 10.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-03",
+        "category": "Software",
+        "is_active": false
+    },
+    {
+        "name": "PlayStation Plus Essential",
+        "cost": 94.99,
+        "cycle": "annually",
+        "renewal_date": "2027-03-28",
+        "category": "Gaming",
+        "is_active": false
+    },
+    {
+        "name": "Xbox Game Pass Ultimate",
+        "cost": 22.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-03",
+        "category": "Gaming",
+        "is_active": true
+    },
+    {
+        "name": "Nintendo Switch Online",
+        "cost": 24.99,
+        "cycle": "annually",
+        "renewal_date": "2026-12-09",
+        "category": "Gaming",
+        "is_active": true
+    },
+    {
+        "name": "Crave",
+        "cost": 19.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-28",
+        "category": "Entertainment",
+        "is_active": false
+    },
+    {
+        "name": "Audible",
+        "cost": 14.95,
+        "cycle": "monthly",
+        "renewal_date": "2027-05-29",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Kindle Unlimited",
+        "cost": 11.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-23",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Dropbox Plus",
+        "cost": 15.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-05-27",
+        "category": "Cloud Storage",
+        "is_active": true
+    },
+    {
+        "name": "1Password",
+        "cost": 35.88,
+        "cycle": "annually",
+        "renewal_date": "2027-01-22",
+        "category": "Security",
+        "is_active": false
+    },
+    {
+        "name": "NordVPN",
+        "cost": 59.88,
+        "cycle": "annually",
+        "renewal_date": "2027-01-24",
+        "category": "Security",
+        "is_active": true
+    },
+    {
+        "name": "GoodLife Fitness",
+        "cost": 54.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-05-31",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "Planet Fitness",
+        "cost": 15.0,
+        "cycle": "monthly",
+        "renewal_date": "2026-12-28",
+        "category": "Health & Fitness",
+        "is_active": false
+    },
+    {
+        "name": "Headspace",
+        "cost": 69.99,
+        "cycle": "annually",
+        "renewal_date": "2027-09-06",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "Calm",
+        "cost": 69.99,
+        "cycle": "annually",
+        "renewal_date": "2027-06-17",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "HelloFresh",
+        "cost": 89.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-14",
+        "category": "Food & Dining",
+        "is_active": true
+    },
+    {
+        "name": "Uber One",
+        "cost": 9.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-23",
+        "category": "Food & Dining",
+        "is_active": true
+    },
+    {
+        "name": "DoorDash DashPass",
+        "cost": 9.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-27",
+        "category": "Food & Dining",
+        "is_active": true
+    },
+    {
+        "name": "Costco Gold Star",
+        "cost": 65.0,
+        "cycle": "annually",
+        "renewal_date": "2027-12-01",
+        "category": "Shopping",
+        "is_active": true
+    },
+    {
+        "name": "New York Times",
+        "cost": 17.0,
+        "cycle": "monthly",
+        "renewal_date": "2026-12-29",
+        "category": "News",
+        "is_active": true
+    },
+    {
+        "name": "The Athletic",
+        "cost": 71.99,
+        "cycle": "annually",
+        "renewal_date": "2027-05-03",
+        "category": "News",
+        "is_active": true
+    },
+    {
+        "name": "Medium",
+        "cost": 5.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-04-04",
+        "category": "News",
+        "is_active": true
+    },
+    {
+        "name": "Notion Plus",
+        "cost": 10.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-06-18",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Canva Pro",
+        "cost": 14.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-07-26",
+        "category": "Software",
+        "is_active": true
+    },
+    {
+        "name": "Slack Pro",
+        "cost": 8.75,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-27",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Zoom Pro",
+        "cost": 15.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-06-05",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Duolingo Super",
+        "cost": 83.99,
+        "cycle": "annually",
+        "renewal_date": "2027-11-14",
+        "category": "Education",
+        "is_active": true
+    },
+    {
+        "name": "Coursera Plus",
+        "cost": 59.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-30",
+        "category": "Education",
+        "is_active": true
+    },
+    {
+        "name": "LinkedIn Premium",
+        "cost": 39.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-13",
+        "category": "Education",
+        "is_active": true
+    },
+    {
+        "name": "Strava",
+        "cost": 11.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-05",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "Peloton App",
+        "cost": 12.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-27",
+        "category": "Health & Fitness",
+        "is_active": false
+    },
+    {
+        "name": "Crunchyroll",
+        "cost": 9.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-06-18",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Paramount+",
+        "cost": 10.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-29",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Apple TV+",
+        "cost": 12.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-21",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Apple Music",
+        "cost": 10.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-01-03",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Tidal",
+        "cost": 10.99,
+        "cycle": "monthly",
+        "renewal_date": "2026-12-22",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "ProtonMail Plus",
+        "cost": 47.88,
+        "cycle": "annually",
+        "renewal_date": "2027-06-29",
+        "category": "Security",
+        "is_active": true
+    },
+    {
+        "name": "Bitwarden Premium",
+        "cost": 10.0,
+        "cycle": "annually",
+        "renewal_date": "2027-01-08",
+        "category": "Security",
+        "is_active": true
+    },
+    {
+        "name": "Evernote Personal",
+        "cost": 14.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-22",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Todoist Pro",
+        "cost": 48.0,
+        "cycle": "annually",
+        "renewal_date": "2027-03-24",
+        "category": "Productivity",
+        "is_active": false
+    },
+    {
+        "name": "Netflix #2",
+        "cost": 16.49,
+        "cycle": "monthly",
+        "renewal_date": "2027-06-26",
+        "category": "Entertainment",
+        "is_active": false
+    },
+    {
+        "name": "Spotify #2",
+        "cost": 13.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-17",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Amazon Prime #2",
+        "cost": 9.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-15",
+        "category": "Shopping",
+        "is_active": true
+    },
+    {
+        "name": "Amazon Prime Annual #2",
+        "cost": 99.0,
+        "cycle": "annually",
+        "renewal_date": "2027-09-19",
+        "category": "Shopping",
+        "is_active": true
+    },
+    {
+        "name": "Disney+ #2",
+        "cost": 14.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-01",
+        "category": "Entertainment",
+        "is_active": false
+    },
+    {
+        "name": "YouTube Premium #2",
+        "cost": 13.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-30",
+        "category": "Entertainment",
+        "is_active": false
+    },
+    {
+        "name": "Apple iCloud+ 200GB #2",
+        "cost": 3.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-06-09",
+        "category": "Cloud Storage",
+        "is_active": true
+    },
+    {
+        "name": "Google One 2TB #2",
+        "cost": 13.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-14",
+        "category": "Cloud Storage",
+        "is_active": false
+    },
+    {
+        "name": "Microsoft 365 Personal #2",
+        "cost": 79.0,
+        "cycle": "annually",
+        "renewal_date": "2027-01-21",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Adobe Creative Cloud #2",
+        "cost": 74.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-01-31",
+        "category": "Software",
+        "is_active": true
+    },
+    {
+        "name": "ChatGPT Plus #2",
+        "cost": 20.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-23",
+        "category": "Software",
+        "is_active": true
+    },
+    {
+        "name": "GitHub Copilot #2",
+        "cost": 10.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-19",
+        "category": "Software",
+        "is_active": false
+    },
+    {
+        "name": "PlayStation Plus Essential #2",
+        "cost": 94.99,
+        "cycle": "annually",
+        "renewal_date": "2027-10-07",
+        "category": "Gaming",
+        "is_active": true
+    },
+    {
+        "name": "Xbox Game Pass Ultimate #2",
+        "cost": 22.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-06-21",
+        "category": "Gaming",
+        "is_active": false
+    },
+    {
+        "name": "Nintendo Switch Online #2",
+        "cost": 24.99,
+        "cycle": "annually",
+        "renewal_date": "2027-10-07",
+        "category": "Gaming",
+        "is_active": false
+    },
+    {
+        "name": "Crave #2",
+        "cost": 19.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-02",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Audible #2",
+        "cost": 14.95,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-15",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Kindle Unlimited #2",
+        "cost": 11.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-19",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Dropbox Plus #2",
+        "cost": 15.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-20",
+        "category": "Cloud Storage",
+        "is_active": true
+    },
+    {
+        "name": "1Password #2",
+        "cost": 35.88,
+        "cycle": "annually",
+        "renewal_date": "2027-10-30",
+        "category": "Security",
+        "is_active": true
+    },
+    {
+        "name": "NordVPN #2",
+        "cost": 59.88,
+        "cycle": "annually",
+        "renewal_date": "2027-02-01",
+        "category": "Security",
+        "is_active": true
+    },
+    {
+        "name": "GoodLife Fitness #2",
+        "cost": 54.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-07-16",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "Planet Fitness #2",
+        "cost": 15.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-07-26",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "Headspace #2",
+        "cost": 69.99,
+        "cycle": "annually",
+        "renewal_date": "2027-04-19",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "Calm #2",
+        "cost": 69.99,
+        "cycle": "annually",
+        "renewal_date": "2027-08-22",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "HelloFresh #2",
+        "cost": 89.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-22",
+        "category": "Food & Dining",
+        "is_active": true
+    },
+    {
+        "name": "Uber One #2",
+        "cost": 9.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-29",
+        "category": "Food & Dining",
+        "is_active": true
+    },
+    {
+        "name": "DoorDash DashPass #2",
+        "cost": 9.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-22",
+        "category": "Food & Dining",
+        "is_active": true
+    },
+    {
+        "name": "Costco Gold Star #2",
+        "cost": 65.0,
+        "cycle": "annually",
+        "renewal_date": "2027-02-26",
+        "category": "Shopping",
+        "is_active": true
+    },
+    {
+        "name": "New York Times #2",
+        "cost": 17.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-08",
+        "category": "News",
+        "is_active": true
+    },
+    {
+        "name": "The Athletic #2",
+        "cost": 71.99,
+        "cycle": "annually",
+        "renewal_date": "2027-08-13",
+        "category": "News",
+        "is_active": true
+    },
+    {
+        "name": "Medium #2",
+        "cost": 5.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-01",
+        "category": "News",
+        "is_active": true
+    },
+    {
+        "name": "Notion Plus #2",
+        "cost": 10.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-05-12",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Canva Pro #2",
+        "cost": 14.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-01-04",
+        "category": "Software",
+        "is_active": true
+    },
+    {
+        "name": "Slack Pro #2",
+        "cost": 8.75,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-22",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Zoom Pro #2",
+        "cost": 15.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-01-18",
+        "category": "Productivity",
+        "is_active": false
+    },
+    {
+        "name": "Duolingo Super #2",
+        "cost": 83.99,
+        "cycle": "annually",
+        "renewal_date": "2027-01-10",
+        "category": "Education",
+        "is_active": true
+    },
+    {
+        "name": "Coursera Plus #2",
+        "cost": 59.0,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-09",
+        "category": "Education",
+        "is_active": false
+    },
+    {
+        "name": "LinkedIn Premium #2",
+        "cost": 39.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-09-13",
+        "category": "Education",
+        "is_active": true
+    },
+    {
+        "name": "Strava #2",
+        "cost": 11.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-04-20",
+        "category": "Health & Fitness",
+        "is_active": false
+    },
+    {
+        "name": "Peloton App #2",
+        "cost": 12.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-03-24",
+        "category": "Health & Fitness",
+        "is_active": true
+    },
+    {
+        "name": "Crunchyroll #2",
+        "cost": 9.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-05-14",
+        "category": "Entertainment",
+        "is_active": false
+    },
+    {
+        "name": "Paramount+ #2",
+        "cost": 10.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-11-14",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Apple TV+ #2",
+        "cost": 12.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-07-18",
+        "category": "Entertainment",
+        "is_active": false
+    },
+    {
+        "name": "Apple Music #2",
+        "cost": 10.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-05",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "Tidal #2",
+        "cost": 10.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-03-31",
+        "category": "Entertainment",
+        "is_active": true
+    },
+    {
+        "name": "ProtonMail Plus #2",
+        "cost": 47.88,
+        "cycle": "annually",
+        "renewal_date": "2027-05-28",
+        "category": "Security",
+        "is_active": true
+    },
+    {
+        "name": "Bitwarden Premium #2",
+        "cost": 10.0,
+        "cycle": "annually",
+        "renewal_date": "2027-10-03",
+        "category": "Security",
+        "is_active": true
+    },
+    {
+        "name": "Evernote Personal #2",
+        "cost": 14.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-10-03",
+        "category": "Productivity",
+        "is_active": true
+    },
+    {
+        "name": "Todoist Pro #2",
+        "cost": 50.0,
+        "cycle": "annually",
+        "renewal_date": "2026-13-09",
+        "category": "Productivity",
+        "is_active": false
+    },
+    {
+        "name": "Netflix",
+        "cost": 17.99,
+        "cycle": "monthly",
+        "renewal_date": "2027-02-28",
+        "category": "Entertainment",
+        "is_active": true
+    }
+]
